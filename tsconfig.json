@@ -3,7 +3,7 @@
     "target": "ES6",
     "lib": ["ES6", "DOM"],
     "module": "CommonJS",
-    "moduleResolution": "node",
+    "moduleResolution": "bundler",
     "strict": true,
     "noImplicitAny": true,
     "strictNullChecks": true,
